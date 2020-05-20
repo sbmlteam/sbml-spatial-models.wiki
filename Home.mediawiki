@@ -1,0 +1,55 @@
+For the SBML Spatial Models wiki, we're keeping track of what models can be read by or simulated by what tools:
+
+
+* Analytic Models
+* CSG Models
+** organelles.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** organelles_SpatialUseCompression.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+
+
+* Mixed Geometry Models
+** all.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** all_SpatialUseCompression.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+
+* Parametric Models
+** cell.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** cell_SpatialUseCompression.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** framework.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** framework_SpatialUseCompression.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+
+* SampledField Models
+** akira_sampledfield.xml
+*** Created by:  (XitoSBML?)
+*** Importable by:
+** all_SpatialImage.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** all_SpatialImage_SpatialUseCompression.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** cell_SpatialImage_SpatialUseCompression.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** framework_SpatialImage.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+** framework_SpatialImage_SpatialUseCompression.xml
+*** Created by:  CellOrganizer
+*** Importable by:
+
